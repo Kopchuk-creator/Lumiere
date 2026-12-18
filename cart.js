@@ -201,7 +201,7 @@
     var body =
       '<div class="order-success">' +
       '<div class="order-success__icon" aria-hidden="true">✓</div>' +
-      '<h2 class="checkout-legend" id="order-success-title" tabindex="-1">Замовлення підтверджено!</h2>' +
+      '<h2 class="checkout-legend" id="order-success-title" tabindex="-1">Замовлення прийнято (демо)</h2>' +
       '<p class="order-success__num">№ ' + o.id + '</p>' +
       '<ul class="order-success__list">' + items +
       '<li><span><strong>Разом</strong></span><span><strong>' + money(o.total) + '</strong></span></li>' +
