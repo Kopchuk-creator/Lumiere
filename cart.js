@@ -188,7 +188,8 @@
     var foot =
       '<div class="cart-total"><span class="cart-total__label">Разом (' + cartCount() + ' тов.)</span>' +
       '<span class="cart-total__sum">' + money(cartTotal()) + '</span></div>' +
-      '<button type="submit" form="checkout-form" class="btn btn--gold" id="co-submit"' + (checkout.consent ? '' : ' disabled') + '>Підтвердити замовлення</button>';
+      '<button type="submit" form="checkout-form" class="btn btn--gold" id="co-submit"' + (checkout.consent ? '' : ' disabled') + '>Підтвердити замовлення</button>' +
+      '<p class="demo-note">Навчальний проєкт: дані нікуди не надсилаються</p>';
     return { title: 'Оформлення ♡', body: body, foot: foot };
   }
 
@@ -207,7 +208,7 @@
       '<li><span>Отримання</span><span>' + (o.mode === 'delivery' ? 'Доставка' : 'Самовивіз із салону') + '</span></li>' +
       '<li><span>Оплата</span><span>' + (o.payment === 'card' ? 'Карткою онлайн' : 'Готівкою при отриманні') + '</span></li>' +
       '</ul>' +
-      '<p style="font-size: var(--fs-small);">' + esc(o.name) + ', адміністратор зв’яжеться з вами за номером <strong>' + esc(o.phone) + '</strong> для підтвердження.</p>' +
+      '<p style="font-size: var(--fs-small);">' + esc(o.name) + ', це демонстрація навчального проєкту: замовлення нікуди не надіслано, і дзвінка від адміністратора не буде.</p>' +
       '</div>';
     var foot = '<button type="button" class="btn btn--gold" data-close-cart>Чудово, дякую ♡</button>';
     return { title: 'Готово!', body: body, foot: foot };

@@ -223,7 +223,7 @@
 
   /* Крок 4 — контакти */
   function renderStep4() {
-    var html = '<fieldset>' + stepHeader('Ваші контакти', 'Адміністратор зателефонує для підтвердження запису.');
+    var html = '<fieldset>' + stepHeader('Ваші контакти', 'Це навчальний проєкт: дані нікуди не надсилаються, дзвінка від адміністратора не буде.');
     html +=
       '<div class="form-field">' +
       '<label for="bf-name">Ім’я <span class="req" aria-hidden="true">*</span></label>' +
@@ -281,7 +281,8 @@
     html += block('Контакти',
       esc(state.name) + '<br>' + esc(state.phone) + '<br>' + esc(state.email) +
       (state.comment ? '<br><em>«' + esc(state.comment) + '»</em>' : ''), 4);
-    html += navButtons('Підтвердити запис ✓') + '</fieldset>';
+    html += navButtons('Підтвердити запис ✓') +
+      '<p class="demo-note">Навчальний проєкт: дані нікуди не надсилаються</p></fieldset>';
     return html;
   }
 
@@ -295,7 +296,7 @@
       '<h2 id="step-title" tabindex="-1">Запис прийнято!</h2>' +
       '<p>' + esc(state.name) + ', чекаємо на вас <strong>' + formatDateHuman(state.date) +
       ' о ' + state.time + '</strong> на послугу «' + esc(service.name) + '».</p>' +
-      '<p>Адміністратор зателефонує на <strong>' + esc(state.phone) + '</strong> для підтвердження.</p>' +
+      '<p>Це демонстрація навчального проєкту: запис нікуди не надіслано, і дзвінка від адміністратора не буде.</p>' +
       '<p><a class="btn btn--gold" href="index.html">На головну</a></p>' +
       '</div>';
     announce('Запис підтверджено');

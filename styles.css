@@ -743,6 +743,7 @@ h1 em, h2 em, .display em { color: var(--c-pink-deep); font-style: italic; }
   margin-top: var(--space-5);
 }
 .booking-nav .btn--back { margin-right: auto; }
+.booking-step .demo-note { text-align: right; }
 
 /* Вибір послуги/майстра — картки-кнопки */
 .pick-grid {
@@ -945,22 +946,17 @@ h1 em, h2 em, .display em { color: var(--c-pink-deep); font-style: italic; }
   margin-top: var(--space-3) !important;
 }
 .socials li { margin-bottom: 0; }
-.socials a {
+/* Навчальний проєкт: сторінок у соцмережах немає — іконки неактивні */
+.socials__item {
   width: 40px; height: 40px;
   border-radius: 50%;
   border: 1.5px solid rgba(249, 168, 212, 0.45);
   color: #F9A8D4;
   display: flex; align-items: center; justify-content: center;
-  transition: background var(--t-fast), color var(--t-fast), transform var(--t-fast), border-color var(--t-fast);
+  opacity: .4;
+  cursor: default;
 }
 .socials svg { width: 19px; height: 19px; }
-.socials a:hover {
-  background: var(--grad-main);
-  background-origin: border-box;
-  border-color: transparent;
-  color: #fff;
-  transform: translateY(-3px);
-}
 
 /* --- Списки посилань зі стрілкою при наведенні --- */
 .footer__links a {
@@ -1001,6 +997,10 @@ h1 em, h2 em, .display em { color: var(--c-pink-deep); font-style: italic; }
 }
 .to-top:hover { background: var(--c-pink); border-color: transparent; color: #fff; }
 .footer__bottom p { margin: 0; }
+.footer__demo { color: #D9C6EA; }
+
+/* Позначка «Навчальний проєкт» під кнопками форм */
+.demo-note { width: 100%; margin: var(--space-2) 0 0; font-size: 0.78rem; color: #6B5B7A; text-align: center; }
 
 /* ---------- Хлібні крихти / hero сторінок ---------- */
 .page-hero { padding: var(--space-6) 0 var(--space-5); }
@@ -1141,6 +1141,7 @@ body.page-404 > .footer { margin-top: 0; padding-top: 0; }
   .progress li::after { top: 14px; }
   .booking-nav { flex-direction: column-reverse; }
   .booking-nav .btn { width: 100%; }
+  .booking-step .demo-note { text-align: center; }
   .footer__grid { grid-template-columns: 1fr; }
 }
 
